@@ -21,4 +21,3 @@ Flutter ve Dart kullanılarak geliştirilmiş; REST API üzerinden ürün verisi
 1. Depoyu bilgisayarınıza klonlayın veya proje klasörüne girin (GitHub profili: `https://github.com/iremnc17`):
    ```bash
    git clone [https://github.com/iremnc17/mini_katalog_app.git](https://github.com/iremnc17/mini_katalog_app.git)
-   cd mini_katalog_app
